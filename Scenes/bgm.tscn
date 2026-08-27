@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dgdoy3a72rktg"]
+
+[ext_resource type="AudioStream" uid="uid://bu2vwq32igtsq" path="res://Audio/Seventh%20Seal.mp3" id="1_2kasm"]
+[ext_resource type="Script" uid="uid://dhsnspnapdphi" path="res://Scripts/bgm.gd" id="2_qur3m"]
+
+[node name="BGM" type="AudioStreamPlayer" unique_id=1276575399]
+stream = ExtResource("1_2kasm")
+autoplay = true
+script = ExtResource("2_qur3m")

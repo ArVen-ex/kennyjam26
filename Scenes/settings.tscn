@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://b8xdpf21ow1mr"]
+
+[ext_resource type="Texture2D" uid="uid://cu1jmv5u7qht7" path="res://Assets/Spritesheet/spritesheet-double.png" id="1_4geyq"]
+[ext_resource type="Script" uid="uid://csua2vgrcr6aw" path="res://Scripts/settings.gd" id="1_lhmql"]
+[ext_resource type="FontFile" uid="uid://d1k8tjm0aq5eb" path="res://Fonts/Averia-Regular.ttf" id="2_i44u3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8x8h4"]
+atlas = ExtResource("1_4geyq")
+region = Rect2(768, 896, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhmql"]
+atlas = ExtResource("1_4geyq")
+region = Rect2(0, 0, 512, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ehe0"]
+atlas = ExtResource("1_4geyq")
+region = Rect2(287, 1153, 97, 47)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i44u3"]
+texture = SubResource("AtlasTexture_1ehe0")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lhmql"]
+texture = SubResource("AtlasTexture_1ehe0")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[node name="SettingsMenu" type="Control" unique_id=1961461115]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lhmql")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1255912986]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.52519655, 0, 0.05083479, 1)
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=2066239347]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -741.0
+offset_top = -465.0
+offset_right = 713.0
+offset_bottom = 447.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_8x8h4")
+patch_margin_left = 40
+patch_margin_top = 40
+patch_margin_right = 40
+patch_margin_bottom = 40
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1426267381]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.37300003
+anchor_right = 0.5
+anchor_bottom = 0.37300003
+offset_left = -270.0
+offset_top = -376.84003
+offset_right = 242.0
+offset_bottom = -248.84003
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_lhmql")
+
+[node name="Title" type="Label" parent="TextureRect" unique_id=633744015]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 39.0
+offset_right = 417.0
+offset_bottom = 94.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_i44u3")
+theme_override_font_sizes/font_size = 40
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingsButton" type="Button" parent="TextureRect" unique_id=815878860]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.57600003
+anchor_top = 0.61600006
+anchor_right = 0.57600003
+anchor_bottom = 1.8800001
+offset_left = -109.91202
+offset_top = 835.152
+offset_right = 43.087982
+offset_bottom = 747.36005
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.54349333, 0, 0.17179638, 1)
+theme_override_colors/font_hover_color = Color(0.8907093, 3.3787786e-05, 0.64002836, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("2_i44u3")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_i44u3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_lhmql")
+theme_override_styles/hover = SubResource("StyleBoxTexture_lhmql")
+text = "Go back
+"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1604412798]
+layout_mode = 0
+offset_left = 770.0
+offset_top = 373.0
+offset_right = 1133.0
+offset_bottom = 597.0
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=907298559]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6745098)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = -11
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 10
+theme_override_fonts/font = ExtResource("2_i44u3")
+theme_override_font_sizes/font_size = 50
+text = "Music Volume"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicSlider" type="HSlider" parent="VBoxContainer" unique_id=1051222358]
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[connection signal="pressed" from="TextureRect/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="value_changed" from="VBoxContainer/MusicSlider" to="." method="_on_music_slider_value_changed"]

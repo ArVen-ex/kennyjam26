@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://bhjgrc53u3c2x"]
+
+[ext_resource type="Texture2D" uid="uid://iigbq4tol3j8" path="res://Assets/spritesheet.png" id="1_hvpck"]
+[ext_resource type="Script" uid="uid://b5o27yv6ma14s" path="res://Scripts/food_fish.gd" id="1_p5wtx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xk4re"]
+radius = 29.614185
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p5wtx"]
+atlas = ExtResource("1_hvpck")
+region = Rect2(576, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8dqsf"]
+atlas = ExtResource("1_hvpck")
+region = Rect2(512, 448, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cou83"]
+atlas = ExtResource("1_hvpck")
+region = Rect2(448, 704, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i7jw0"]
+atlas = ExtResource("1_hvpck")
+region = Rect2(512, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvc2d"]
+atlas = ExtResource("1_hvpck")
+region = Rect2(448, 320, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33cpp"]
+atlas = ExtResource("1_hvpck")
+region = Rect2(448, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cy6dd"]
+atlas = ExtResource("1_hvpck")
+region = Rect2(448, 576, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8x8h4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p5wtx")
+}],
+"loop": 1,
+"name": &"blue",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8dqsf")
+}],
+"loop": 1,
+"name": &"green",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cou83")
+}],
+"loop": 1,
+"name": &"grey",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7jw0")
+}],
+"loop": 1,
+"name": &"puffer",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvc2d")
+}],
+"loop": 1,
+"name": &"purple",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33cpp")
+}],
+"loop": 1,
+"name": &"red",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cy6dd")
+}],
+"loop": 1,
+"name": &"yellow",
+"speed": 5.0
+}]
+
+[node name="FoodFish" type="Area2D" unique_id=393416757 groups=["food_fish"]]
+script = ExtResource("1_p5wtx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1605200399]
+shape = SubResource("CircleShape2D_xk4re")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=638280838]
+sprite_frames = SubResource("SpriteFrames_8x8h4")
+animation = &"yellow"

@@ -1,0 +1,320 @@
+[gd_scene format=4 uid="uid://caq87dn6e4wa3"]
+
+[ext_resource type="PackedScene" uid="uid://daifopk11lg4f" path="res://Scenes/player.tscn" id="1_6yv5d"]
+[ext_resource type="Script" uid="uid://dfr2xw1fs7k5p" path="res://Scripts/sea.gd" id="1_i03vu"]
+[ext_resource type="TileSet" uid="uid://fhc4edf4kmq7" path="res://Assets/BaseTileSheet.tres" id="1_ienxt"]
+[ext_resource type="PackedScene" uid="uid://bhjgrc53u3c2x" path="res://Scenes/food_fish.tscn" id="2_rgeed"]
+[ext_resource type="AudioStream" uid="uid://dyvbcef7mdcwg" path="res://Audio/universfield-level-up-06-370051.mp3" id="5_47cma"]
+[ext_resource type="FontFile" uid="uid://d1k8tjm0aq5eb" path="res://Fonts/Averia-Regular.ttf" id="6_i28qj"]
+[ext_resource type="Texture2D" uid="uid://cu1jmv5u7qht7" path="res://Assets/Spritesheet/spritesheet-double.png" id="7_d3c2h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8x8h4"]
+size = Vector2(63, 1043)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i28qj"]
+atlas = ExtResource("7_d3c2h")
+region = Rect2(287, 1153, 97, 47)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_d3c2h"]
+texture = SubResource("AtlasTexture_i28qj")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r5xic"]
+texture = SubResource("AtlasTexture_i28qj")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5xic"]
+atlas = ExtResource("7_d3c2h")
+region = Rect2(287, 1153, 97, 47)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jkokv"]
+texture = SubResource("AtlasTexture_r5xic")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l1lff"]
+texture = SubResource("AtlasTexture_r5xic")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8x8h4"]
+atlas = ExtResource("7_d3c2h")
+region = Rect2(896, 384, 128, 128)
+
+[node name="Sea" type="Node2D" unique_id=1797770051]
+script = ExtResource("1_i03vu")
+food_fish_scene = ExtResource("2_rgeed")
+
+[node name="Water" type="TileMapLayer" parent="." unique_id=75280495]
+tile_map_data = PackedByteArray("AAAAAAEAAQAJAAcAAAAAAAIAAQAJAAcAAAAAAAMAAQAJAAcAAAAAAAQAAQAJAAcAAAAAAAUAAQAJAAcAAAAAAAYAAQAJAAcAAAAAAAcAAQAJAAcAAAAAAAgAAQAJAAcAAAAAAAkAAQAJAAcAAAAAAAoAAQAJAAcAAAAAAAsAAQAJAAcAAAAAAAwAAQAJAAcAAAAAAA0AAQAJAAcAAAAAAA4AAQAJAAcAAAAAAA8AAQAJAAcAAAAAABAAAQAJAAcAAAAAABEAAQAJAAcAAAAAABIAAQAJAAcAAAABAAEAAQAJAAcAAAABAAIAAQAJAAcAAAABAAMAAQAJAAcAAAABAAQAAQAJAAcAAAABAAUAAQAJAAcAAAABAAYAAQAJAAcAAAABAAcAAQAJAAcAAAABAAgAAQAJAAcAAAABAAkAAQAJAAcAAAABAAoAAQAJAAcAAAABAAsAAQAJAAcAAAABAAwAAQAJAAcAAAABAA0AAQAJAAcAAAABAA4AAQAJAAcAAAABAA8AAQAJAAcAAAABABAAAQAJAAcAAAABABEAAQAJAAcAAAABABIAAQAJAAcAAAACAAEAAQAJAAcAAAACAAIAAQAJAAcAAAACAAMAAQAJAAcAAAACAAQAAQAJAAcAAAACAAUAAQAJAAcAAAACAAYAAQAJAAcAAAACAAcAAQAJAAcAAAACAAgAAQAJAAcAAAACAAkAAQAJAAcAAAACAAoAAQAJAAcAAAACAAsAAQAJAAcAAAACAAwAAQAJAAcAAAACAA0AAQAJAAcAAAACAA4AAQAJAAcAAAACAA8AAQAJAAcAAAACABAAAQAJAAcAAAACABEAAQAJAAcAAAACABIAAQAJAAcAAAADAAEAAQAJAAcAAAADAAIAAQAJAAcAAAADAAMAAQAJAAcAAAADAAQAAQAJAAcAAAADAAUAAQAJAAcAAAADAAYAAQAJAAcAAAADAAcAAQAJAAcAAAADAAgAAQAJAAcAAAADAAkAAQAJAAcAAAADAAoAAQAJAAcAAAADAAsAAQAJAAcAAAADAAwAAQAJAAcAAAADAA0AAQAJAAcAAAADAA4AAQAJAAcAAAADAA8AAQAJAAcAAAADABAAAQAJAAcAAAADABEAAQAJAAcAAAADABIAAQAJAAcAAAAEAAEAAQAJAAcAAAAEAAIAAQAJAAcAAAAEAAMAAQAJAAcAAAAEAAQAAQAJAAcAAAAEAAUAAQAJAAcAAAAEAAYAAQAJAAcAAAAEAAcAAQAJAAcAAAAEAAgAAQAJAAcAAAAEAAkAAQAJAAcAAAAEAAoAAQAJAAcAAAAEAAsAAQAJAAcAAAAEAAwAAQAJAAcAAAAEAA0AAQAJAAcAAAAEAA4AAQAJAAcAAAAEAA8AAQAJAAcAAAAEABAAAQAJAAcAAAAEABEAAQAJAAcAAAAEABIAAQAJAAcAAAAFAAEAAQAJAAcAAAAFAAIAAQAJAAcAAAAFAAMAAQAJAAcAAAAFAAQAAQAJAAcAAAAFAAUAAQAJAAcAAAAFAAYAAQAJAAcAAAAFAAcAAQAJAAcAAAAFAAgAAQAJAAcAAAAFAAkAAQAJAAcAAAAFAAoAAQAJAAcAAAAFAAsAAQAJAAcAAAAFAAwAAQAJAAcAAAAFAA0AAQAJAAcAAAAFAA4AAQAJAAcAAAAFAA8AAQAJAAcAAAAFABAAAQAJAAcAAAAFABEAAQAJAAcAAAAFABIAAQAJAAcAAAAGAAEAAQAJAAcAAAAGAAIAAQAJAAcAAAAGAAMAAQAJAAcAAAAGAAQAAQAJAAcAAAAGAAUAAQAJAAcAAAAGAAYAAQAJAAcAAAAGAAcAAQAJAAcAAAAGAAgAAQAJAAcAAAAGAAkAAQAJAAcAAAAGAAoAAQAJAAcAAAAGAAsAAQAJAAcAAAAGAAwAAQAJAAcAAAAGAA0AAQAJAAcAAAAGAA4AAQAJAAcAAAAGAA8AAQAJAAcAAAAGABAAAQAJAAcAAAAGABEAAQAJAAcAAAAGABIAAQAJAAcAAAAHAAEAAQAJAAcAAAAHAAIAAQAJAAcAAAAHAAMAAQAJAAcAAAAHAAQAAQAJAAcAAAAHAAUAAQAJAAcAAAAHAAYAAQAJAAcAAAAHAAcAAQAJAAcAAAAHAAgAAQAJAAcAAAAHAAkAAQAJAAcAAAAHAAoAAQAJAAcAAAAHAAsAAQAJAAcAAAAHAAwAAQAJAAcAAAAHAA0AAQAJAAcAAAAHAA4AAQAJAAcAAAAHAA8AAQAJAAcAAAAHABAAAQAJAAcAAAAHABEAAQAJAAcAAAAHABIAAQAJAAcAAAAIAAEAAQAJAAcAAAAIAAIAAQAJAAcAAAAIAAMAAQAJAAcAAAAIAAQAAQAJAAcAAAAIAAUAAQAJAAcAAAAIAAYAAQAJAAcAAAAIAAcAAQAJAAcAAAAIAAgAAQAJAAcAAAAIAAkAAQAJAAcAAAAIAAoAAQAJAAcAAAAIAAsAAQAJAAcAAAAIAAwAAQAJAAcAAAAIAA0AAQAJAAcAAAAIAA4AAQAJAAcAAAAIAA8AAQAJAAcAAAAIABAAAQAJAAcAAAAIABEAAQAJAAcAAAAIABIAAQAJAAcAAAAJAAEAAQAJAAcAAAAJAAIAAQAJAAcAAAAJAAMAAQAJAAcAAAAJAAQAAQAJAAcAAAAJAAUAAQAJAAcAAAAJAAYAAQAJAAcAAAAJAAcAAQAJAAcAAAAJAAgAAQAJAAcAAAAJAAkAAQAJAAcAAAAJAAoAAQAJAAcAAAAJAAsAAQAJAAcAAAAJAAwAAQAJAAcAAAAJAA0AAQAJAAcAAAAJAA4AAQAJAAcAAAAJAA8AAQAJAAcAAAAJABAAAQAJAAcAAAAJABEAAQAJAAcAAAAJABIAAQAJAAcAAAAKAAEAAQAJAAcAAAAKAAIAAQAJAAcAAAAKAAMAAQAJAAcAAAAKAAQAAQAJAAcAAAAKAAUAAQAJAAcAAAAKAAYAAQAJAAcAAAAKAAcAAQAJAAcAAAAKAAgAAQAJAAcAAAAKAAkAAQAJAAcAAAAKAAoAAQAJAAcAAAAKAAsAAQAJAAcAAAAKAAwAAQAJAAcAAAAKAA0AAQAJAAcAAAAKAA4AAQAJAAcAAAAKAA8AAQAJAAcAAAAKABAAAQAJAAcAAAAKABEAAQAJAAcAAAAKABIAAQAJAAcAAAALAAEAAQAJAAcAAAALAAIAAQAJAAcAAAALAAMAAQAJAAcAAAALAAQAAQAJAAcAAAALAAUAAQAJAAcAAAALAAYAAQAJAAcAAAALAAcAAQAJAAcAAAALAAgAAQAJAAcAAAALAAkAAQAJAAcAAAALAAoAAQAJAAcAAAALAAsAAQAJAAcAAAALAAwAAQAJAAcAAAALAA0AAQAJAAcAAAALAA4AAQAJAAcAAAALAA8AAQAJAAcAAAALABAAAQAJAAcAAAALABEAAQAJAAcAAAALABIAAQAJAAcAAAAMAAEAAQAJAAcAAAAMAAIAAQAJAAcAAAAMAAMAAQAJAAcAAAAMAAQAAQAJAAcAAAAMAAUAAQAJAAcAAAAMAAYAAQAJAAcAAAAMAAcAAQAJAAcAAAAMAAgAAQAJAAcAAAAMAAkAAQAJAAcAAAAMAAoAAQAJAAcAAAAMAAsAAQAJAAcAAAAMAAwAAQAJAAcAAAAMAA0AAQAJAAcAAAAMAA4AAQAJAAcAAAAMAA8AAQAJAAcAAAAMABAAAQAJAAcAAAAMABEAAQAJAAcAAAAMABIAAQAJAAcAAAANAAEAAQAJAAcAAAANAAIAAQAJAAcAAAANAAMAAQAJAAcAAAANAAQAAQAJAAcAAAANAAUAAQAJAAcAAAANAAYAAQAJAAcAAAANAAcAAQAJAAcAAAANAAgAAQAJAAcAAAANAAkAAQAJAAcAAAANAAoAAQAJAAcAAAANAAsAAQAJAAcAAAANAAwAAQAJAAcAAAANAA0AAQAJAAcAAAANAA4AAQAJAAcAAAANAA8AAQAJAAcAAAANABAAAQAJAAcAAAANABEAAQAJAAcAAAANABIAAQAJAAcAAAAOAAEAAQAJAAcAAAAOAAIAAQAJAAcAAAAOAAMAAQAJAAcAAAAOAAQAAQAJAAcAAAAOAAUAAQAJAAcAAAAOAAYAAQAJAAcAAAAOAAcAAQAJAAcAAAAOAAgAAQAJAAcAAAAOAAkAAQAJAAcAAAAOAAoAAQAJAAcAAAAOAAsAAQAJAAcAAAAOAAwAAQAJAAcAAAAOAA0AAQAJAAcAAAAOAA4AAQAJAAcAAAAOAA8AAQAJAAcAAAAOABAAAQAJAAcAAAAOABEAAQAJAAcAAAAOABIAAQAJAAcAAAAPAAEAAQAJAAcAAAAPAAIAAQAJAAcAAAAPAAMAAQAJAAcAAAAPAAQAAQAJAAcAAAAPAAUAAQAJAAcAAAAPAAYAAQAJAAcAAAAPAAcAAQAJAAcAAAAPAAgAAQAJAAcAAAAPAAkAAQAJAAcAAAAPAAoAAQAJAAcAAAAPAAsAAQAJAAcAAAAPAAwAAQAJAAcAAAAPAA0AAQAJAAcAAAAPAA4AAQAJAAcAAAAPAA8AAQAJAAcAAAAPABAAAQAJAAcAAAAPABEAAQAJAAcAAAAPABIAAQAJAAcAAAAQAAEAAQAJAAcAAAAQAAIAAQAJAAcAAAAQAAMAAQAJAAcAAAAQAAQAAQAJAAcAAAAQAAUAAQAJAAcAAAAQAAYAAQAJAAcAAAAQAAcAAQAJAAcAAAAQAAgAAQAJAAcAAAAQAAkAAQAJAAcAAAAQAAoAAQAJAAcAAAAQAAsAAQAJAAcAAAAQAAwAAQAJAAcAAAAQAA0AAQAJAAcAAAAQAA4AAQAJAAcAAAAQAA8AAQAJAAcAAAAQABAAAQAJAAcAAAAQABEAAQAJAAcAAAAQABIAAQAJAAcAAAARAAEAAQAJAAcAAAARAAIAAQAJAAcAAAARAAMAAQAJAAcAAAARAAQAAQAJAAcAAAARAAUAAQAJAAcAAAARAAYAAQAJAAcAAAARAAcAAQAJAAcAAAARAAgAAQAJAAcAAAARAAkAAQAJAAcAAAARAAoAAQAJAAcAAAARAAsAAQAJAAcAAAARAAwAAQAJAAcAAAARAA0AAQAJAAcAAAARAA4AAQAJAAcAAAARAA8AAQAJAAcAAAARABAAAQAJAAcAAAARABEAAQAJAAcAAAARABIAAQAJAAcAAAASAAEAAQAJAAcAAAASAAIAAQAJAAcAAAASAAMAAQAJAAcAAAASAAQAAQAJAAcAAAASAAUAAQAJAAcAAAASAAYAAQAJAAcAAAASAAcAAQAJAAcAAAASAAgAAQAJAAcAAAASAAkAAQAJAAcAAAASAAoAAQAJAAcAAAASAAsAAQAJAAcAAAASAAwAAQAJAAcAAAASAA0AAQAJAAcAAAASAA4AAQAJAAcAAAASAA8AAQAJAAcAAAASABAAAQAJAAcAAAASABEAAQAJAAcAAAASABIAAQAJAAcAAAATAAEAAQAJAAcAAAATAAIAAQAJAAcAAAATAAMAAQAJAAcAAAATAAQAAQAJAAcAAAATAAUAAQAJAAcAAAATAAYAAQAJAAcAAAATAAcAAQAJAAcAAAATAAgAAQAJAAcAAAATAAkAAQAJAAcAAAATAAoAAQAJAAcAAAATAAsAAQAJAAcAAAATAAwAAQAJAAcAAAATAA0AAQAJAAcAAAATAA4AAQAJAAcAAAATAA8AAQAJAAcAAAATABAAAQAJAAcAAAATABEAAQAJAAcAAAATABIAAQAJAAcAAAAUAAEAAQAJAAcAAAAUAAIAAQAJAAcAAAAUAAMAAQAJAAcAAAAUAAQAAQAJAAcAAAAUAAUAAQAJAAcAAAAUAAYAAQAJAAcAAAAUAAcAAQAJAAcAAAAUAAgAAQAJAAcAAAAUAAkAAQAJAAcAAAAUAAoAAQAJAAcAAAAUAAsAAQAJAAcAAAAUAAwAAQAJAAcAAAAUAA0AAQAJAAcAAAAUAA4AAQAJAAcAAAAUAA8AAQAJAAcAAAAUABAAAQAJAAcAAAAUABEAAQAJAAcAAAAUABIAAQAJAAcAAAAVAAEAAQAJAAcAAAAVAAIAAQAJAAcAAAAVAAMAAQAJAAcAAAAVAAQAAQAJAAcAAAAVAAUAAQAJAAcAAAAVAAYAAQAJAAcAAAAVAAcAAQAJAAcAAAAVAAgAAQAJAAcAAAAVAAkAAQAJAAcAAAAVAAoAAQAJAAcAAAAVAAsAAQAJAAcAAAAVAAwAAQAJAAcAAAAVAA0AAQAJAAcAAAAVAA4AAQAJAAcAAAAVAA8AAQAJAAcAAAAVABAAAQAJAAcAAAAVABEAAQAJAAcAAAAVABIAAQAJAAcAAAAWAAEAAQAJAAcAAAAWAAIAAQAJAAcAAAAWAAMAAQAJAAcAAAAWAAQAAQAJAAcAAAAWAAUAAQAJAAcAAAAWAAYAAQAJAAcAAAAWAAcAAQAJAAcAAAAWAAgAAQAJAAcAAAAWAAkAAQAJAAcAAAAWAAoAAQAJAAcAAAAWAAsAAQAJAAcAAAAWAAwAAQAJAAcAAAAWAA0AAQAJAAcAAAAWAA4AAQAJAAcAAAAWAA8AAQAJAAcAAAAWABAAAQAJAAcAAAAWABEAAQAJAAcAAAAWABIAAQAJAAcAAAAXAAEAAQAJAAcAAAAXAAIAAQAJAAcAAAAXAAMAAQAJAAcAAAAXAAQAAQAJAAcAAAAXAAUAAQAJAAcAAAAXAAYAAQAJAAcAAAAXAAcAAQAJAAcAAAAXAAgAAQAJAAcAAAAXAAkAAQAJAAcAAAAXAAoAAQAJAAcAAAAXAAsAAQAJAAcAAAAXAAwAAQAJAAcAAAAXAA0AAQAJAAcAAAAXAA4AAQAJAAcAAAAXAA8AAQAJAAcAAAAXABAAAQAJAAcAAAAXABEAAQAJAAcAAAAXABIAAQAJAAcAAAAYAAEAAQAJAAcAAAAYAAIAAQAJAAcAAAAYAAMAAQAJAAcAAAAYAAQAAQAJAAcAAAAYAAUAAQAJAAcAAAAYAAYAAQAJAAcAAAAYAAcAAQAJAAcAAAAYAAgAAQAJAAcAAAAYAAkAAQAJAAcAAAAYAAoAAQAJAAcAAAAYAAsAAQAJAAcAAAAYAAwAAQAJAAcAAAAYAA0AAQAJAAcAAAAYAA4AAQAJAAcAAAAYAA8AAQAJAAcAAAAYABAAAQAJAAcAAAAYABEAAQAJAAcAAAAYABIAAQAJAAcAAAAZAAEAAQAJAAcAAAAZAAIAAQAJAAcAAAAZAAMAAQAJAAcAAAAZAAQAAQAJAAcAAAAZAAUAAQAJAAcAAAAZAAYAAQAJAAcAAAAZAAcAAQAJAAcAAAAZAAgAAQAJAAcAAAAZAAkAAQAJAAcAAAAZAAoAAQAJAAcAAAAZAAsAAQAJAAcAAAAZAAwAAQAJAAcAAAAZAA0AAQAJAAcAAAAZAA4AAQAJAAcAAAAZAA8AAQAJAAcAAAAZABAAAQAJAAcAAAAZABEAAQAJAAcAAAAZABIAAQAJAAcAAAAaAAEAAQAJAAcAAAAaAAIAAQAJAAcAAAAaAAMAAQAJAAcAAAAaAAQAAQAJAAcAAAAaAAUAAQAJAAcAAAAaAAYAAQAJAAcAAAAaAAcAAQAJAAcAAAAaAAgAAQAJAAcAAAAaAAkAAQAJAAcAAAAaAAoAAQAJAAcAAAAaAAsAAQAJAAcAAAAaAAwAAQAJAAcAAAAaAA0AAQAJAAcAAAAaAA4AAQAJAAcAAAAaAA8AAQAJAAcAAAAaABAAAQAJAAcAAAAaABEAAQAJAAcAAAAaABIAAQAJAAcAAAAbAAEAAQAJAAcAAAAbAAIAAQAJAAcAAAAbAAMAAQAJAAcAAAAbAAQAAQAJAAcAAAAbAAUAAQAJAAcAAAAbAAYAAQAJAAcAAAAbAAcAAQAJAAcAAAAbAAgAAQAJAAcAAAAbAAkAAQAJAAcAAAAbAAoAAQAJAAcAAAAbAAsAAQAJAAcAAAAbAAwAAQAJAAcAAAAbAA0AAQAJAAcAAAAbAA4AAQAJAAcAAAAbAA8AAQAJAAcAAAAbABAAAQAJAAcAAAAbABEAAQAJAAcAAAAbABIAAQAJAAcAAAAcAAEAAQAJAAcAAAAcAAIAAQAJAAcAAAAcAAMAAQAJAAcAAAAcAAQAAQAJAAcAAAAcAAUAAQAJAAcAAAAcAAYAAQAJAAcAAAAcAAcAAQAJAAcAAAAcAAgAAQAJAAcAAAAcAAkAAQAJAAcAAAAcAAoAAQAJAAcAAAAcAAsAAQAJAAcAAAAcAAwAAQAJAAcAAAAcAA0AAQAJAAcAAAAcAA4AAQAJAAcAAAAcAA8AAQAJAAcAAAAcABAAAQAJAAcAAAAcABEAAQAJAAcAAAAcABIAAQAJAAcAAAAdAAEAAQAJAAcAAAAdAAIAAQAJAAcAAAAdAAMAAQAJAAcAAAAdAAQAAQAJAAcAAAAdAAUAAQAJAAcAAAAdAAYAAQAJAAcAAAAdAAcAAQAJAAcAAAAdAAgAAQAJAAcAAAAdAAkAAQAJAAcAAAAdAAoAAQAJAAcAAAAdAAsAAQAJAAcAAAAdAAwAAQAJAAcAAAAdAA0AAQAJAAcAAAAdAA4AAQAJAAcAAAAdAA8AAQAJAAcAAAAdABAAAQAJAAcAAAAdABEAAQAJAAcAAAAdABIAAQAJAAcAAAAeAAEAAQAJAAcAAAAeAAIAAQAJAAcAAAAeAAMAAQAJAAcAAAAeAAQAAQAJAAcAAAAeAAUAAQAJAAcAAAAeAAYAAQAJAAcAAAAeAAcAAQAJAAcAAAAeAAgAAQAJAAcAAAAeAAkAAQAJAAcAAAAeAAoAAQAJAAcAAAAeAAsAAQAJAAcAAAAeAAwAAQAJAAcAAAAeAA0AAQAJAAcAAAAeAA4AAQAJAAcAAAAeAA8AAQAJAAcAAAAeABAAAQAJAAcAAAAeABEAAQAJAAcAAAAeABIAAQAJAAcAAAAfAAEAAQAJAAcAAAAfAAIAAQAJAAcAAAAfAAMAAQAJAAcAAAAfAAQAAQAJAAcAAAAfAAUAAQAJAAcAAAAfAAYAAQAJAAcAAAAfAAcAAQAJAAcAAAAfAAgAAQAJAAcAAAAfAAkAAQAJAAcAAAAfAAoAAQAJAAcAAAAfAAsAAQAJAAcAAAAfAAwAAQAJAAcAAAAfAA0AAQAJAAcAAAAfAA4AAQAJAAcAAAAfAA8AAQAJAAcAAAAfABAAAQAJAAcAAAAfABEAAQAJAAcAAAAfABIAAQAJAAcAAAAAAAAAAQAJAAYAAAABAAAAAQAJAAYAAAACAAAAAQAJAAYAAAADAAAAAQAJAAYAAAAEAAAAAQAJAAYAAAAFAAAAAQAJAAYAAAAGAAAAAQAJAAYAAAAHAAAAAQAJAAYAAAAIAAAAAQAJAAYAAAAJAAAAAQAJAAYAAAAKAAAAAQAJAAYAAAALAAAAAQAJAAYAAAAMAAAAAQAJAAYAAAANAAAAAQAJAAYAAAAOAAAAAQAJAAYAAAAPAAAAAQAJAAYAAAAQAAAAAQAJAAYAAAARAAAAAQAJAAYAAAASAAAAAQAJAAYAAAATAAAAAQAJAAYAAAAUAAAAAQAJAAYAAAAVAAAAAQAJAAYAAAAWAAAAAQAJAAYAAAAXAAAAAQAJAAYAAAAYAAAAAQAJAAYAAAAZAAAAAQAJAAYAAAAaAAAAAQAJAAYAAAAbAAAAAQAJAAYAAAAcAAAAAQAJAAYAAAAdAAAAAQAJAAYAAAAeAAAAAQAJAAYAAAAfAAAAAQAJAAYAAAA=")
+tile_set = ExtResource("1_ienxt")
+
+[node name="Player" parent="." unique_id=2119533772 instance=ExtResource("1_6yv5d")]
+
+[node name="Ground" type="TileMapLayer" parent="." unique_id=1261006023]
+tile_map_data = PackedByteArray("AAAAABAAAQABAAEAAAABABAAAQABAAIAAAACABAAAQABAAIAAAADABAAAQABAAEAAAAEABAAAQABAAAAAAAFABAAAQABAAIAAAAGABAAAQABAAMAAAAHABAAAQABAAAAAAAIABAAAQABAAEAAAAJABAAAQABAAEAAAAKABAAAQABAAIAAAALABAAAQABAAIAAAAMABAAAQABAAMAAAANABAAAQABAAAAAAAOABAAAQABAAMAAAAPABAAAQABAAIAAAAQABAAAQABAAEAAAARABAAAQABAAAAAAASABAAAQABAAMAAAATABAAAQABAAMAAAAUABAAAQABAAIAAAAVABAAAQABAAAAAAAWABAAAQABAAIAAAAXABAAAQABAAEAAAAYABAAAQABAAEAAAAZABAAAQABAAMAAAAaABAAAQABAAAAAAAbABAAAQABAAEAAAAcABAAAQABAAAAAAAdABAAAQABAAIAAAA=")
+tile_set = ExtResource("1_ienxt")
+
+[node name="Decor" type="TileMapLayer" parent="." unique_id=1957920622]
+tile_map_data = PackedByteArray("AAAAAA8AAQADAAsAAAABAA8AAQADAAsAAAACAA8AAQAEAAkAAAADAA8AAQAEAAkAAAAEAA8AAQAEAAkAAAAFAA8AAQAEAAkAAAAGAA8AAQAEAAkAAAAHAA8AAQAEAAkAAAAIAA8AAQAEAAYAAAAJAA8AAQAEAAYAAAAKAA8AAQAEAAYAAAALAA8AAQAEAAYAAAAMAA8AAQAEAAYAAAANAA8AAQAEAAYAAAAOAA8AAQAEAAYAAAAQAA8AAQADAAYAAAARAA8AAQADAAYAAAASAA8AAQADAAYAAAATAA8AAQADAAYAAAAYAA8AAQADAAsAAAAZAA8AAQADAAsAAAAaAA8AAQADAAsAAAAUAA8AAQAEAAsAAAAVAA8AAQAEAAsAAAAcAA8AAQAEAAsAAAAdAA8AAQAEAAsAAAA=")
+tile_set = ExtResource("1_ienxt")
+
+[node name="Boundaries" type="StaticBody2D" parent="." unique_id=147420914]
+
+[node name="LeftWall" type="CollisionShape2D" parent="Boundaries" unique_id=64859565]
+position = Vector2(-2, 552)
+shape = SubResource("RectangleShape2D_8x8h4")
+
+[node name="RightWall" type="CollisionShape2D" parent="Boundaries" unique_id=1959585791]
+position = Vector2(1925, 517)
+shape = SubResource("RectangleShape2D_8x8h4")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=961800867]
+
+[node name="TimerTileMap" type="TileMapLayer" parent="UI" unique_id=1775260302]
+tile_set = ExtResource("1_ienxt")
+
+[node name="TimerLabel" type="Label" parent="UI" unique_id=2095066290]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+
+[node name="NotificationLabel" type="Label" parent="UI" unique_id=269625948]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -297.5
+offset_top = -44.0
+offset_right = 297.5
+offset_bottom = 44.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 64
+
+[node name="LevelUp" type="AudioStreamPlayer2D" parent="." unique_id=2103592883]
+stream = ExtResource("5_47cma")
+
+[node name="PauseButton" type="Button" parent="." unique_id=743246075]
+anchors_preset = -1
+anchor_left = 0.57600003
+anchor_top = 0.61600006
+anchor_right = 0.57600003
+anchor_bottom = 0.61600006
+offset_left = 1744.0
+offset_top = 1008.0
+offset_right = 1897.0
+offset_bottom = 1082.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.54349333, 0, 0.17179638, 1)
+theme_override_colors/font_hover_color = Color(0.8907093, 3.3787786e-05, 0.64002836, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_i28qj")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_d3c2h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_r5xic")
+theme_override_styles/hover = SubResource("StyleBoxTexture_r5xic")
+text = "Pause
+"
+
+[node name="GameOverOverlay" type="CanvasLayer" parent="." unique_id=1863972282]
+process_mode = 3
+
+[node name="FinalLabel" type="Label" parent="GameOverOverlay" unique_id=1499781421]
+anchors_preset = -1
+anchor_right = 0.143
+anchor_bottom = 0.13800001
+offset_left = 901.0
+offset_top = 353.0
+offset_right = 704.70087
+offset_bottom = 248.95999
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_i28qj")
+theme_override_font_sizes/font_size = 40
+text = "1"
+
+[node name="PBLabel" type="Label" parent="GameOverOverlay" unique_id=489563075]
+anchors_preset = -1
+anchor_right = 0.16000001
+anchor_bottom = 0.094000004
+offset_left = 897.0
+offset_top = 292.0
+offset_right = 702.8
+offset_bottom = 235.48
+theme_override_colors/font_color = Color(0.9999998, 0.07657992, 0.8394082, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_i28qj")
+theme_override_font_sizes/font_size = 40
+text = "1"
+
+[node name="Restart" type="Button" parent="GameOverOverlay" unique_id=935816074]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = -114.0
+offset_right = 66.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.54349333, 0, 0.17179638, 1)
+theme_override_colors/font_hover_color = Color(0.8907093, 3.3787786e-05, 0.64002836, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_i28qj")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_jkokv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_l1lff")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l1lff")
+text = "Restart
+"
+
+[node name="MainMenu2" type="Button" parent="GameOverOverlay" unique_id=1545205751]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -14.0
+offset_right = 90.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.54349333, 0, 0.17179638, 1)
+theme_override_colors/font_hover_color = Color(0.8907093, 3.3787786e-05, 0.64002836, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_i28qj")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_jkokv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_l1lff")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l1lff")
+text = "Main Menu
+"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="GameOverOverlay" unique_id=2132629921]
+offset_left = 571.0
+offset_top = 638.0
+offset_right = 1349.0
+offset_bottom = 924.0
+texture = SubResource("AtlasTexture_8x8h4")
+patch_margin_left = 40
+patch_margin_top = 40
+patch_margin_right = 40
+patch_margin_bottom = 40
+
+[node name="Label" type="Label" parent="GameOverOverlay/NinePatchRect" unique_id=949342929]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -330.0
+offset_top = -81.0
+offset_right = 338.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(10.581538, 8.609527, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_i28qj")
+theme_override_font_sizes/font_size = 18
+text = "Done All By Myself 
+ArVen 
+
+
+Credits to:
+Kenny.nl for the Assets
+Pixabay for the Sound Effects and Music
+Font Library for the fonts
+
+and minor shout out to my brain to be able to survive learning godot for the first time..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PauseOverlay" type="ColorRect" parent="." unique_id=870142501]
+process_mode = 3
+visible = false
+offset_right = 1921.0
+offset_bottom = 1079.0
+color = Color(0, 0, 0, 0.39215687)
+
+[node name="CenterContainer" type="CenterContainer" parent="PauseOverlay" unique_id=1799770498]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PauseOverlay/CenterContainer" unique_id=1263370013]
+layout_mode = 2
+
+[node name="ResumeButton" type="Button" parent="PauseOverlay/CenterContainer/VBoxContainer" unique_id=391024105]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.54349333, 0, 0.17179638, 1)
+theme_override_colors/font_hover_color = Color(0.8907093, 3.3787786e-05, 0.64002836, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_i28qj")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_jkokv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_l1lff")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l1lff")
+text = "Resume
+"
+
+[node name="MainMenu" type="Button" parent="PauseOverlay/CenterContainer/VBoxContainer" unique_id=970131891]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.54349333, 0, 0.17179638, 1)
+theme_override_colors/font_hover_color = Color(0.8907093, 3.3787786e-05, 0.64002836, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_i28qj")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_jkokv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_l1lff")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l1lff")
+text = "Main Menu
+"
+
+[connection signal="pressed" from="PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="GameOverOverlay/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="GameOverOverlay/MainMenu2" to="." method="_on_main_menu_2_pressed"]
+[connection signal="pressed" from="PauseOverlay/CenterContainer/VBoxContainer/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="PauseOverlay/CenterContainer/VBoxContainer/MainMenu" to="." method="_on_main_menu_pressed"]

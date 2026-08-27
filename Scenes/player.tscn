@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://daifopk11lg4f"]
+
+[ext_resource type="Script" uid="uid://c37dga0uykndn" path="res://Scripts/player.gd" id="1_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://iigbq4tol3j8" path="res://Assets/spritesheet.png" id="1_v0iea"]
+[ext_resource type="AudioStream" uid="uid://cryg51118clu6" path="res://Audio/cryptologymedia-chomp-155392.mp3" id="3_vgqql"]
+[ext_resource type="AudioStream" uid="uid://dgrwf1w0irrqo" path="res://Audio/bannythecoolio-retro-hit-sound-425135.mp3" id="4_fkybt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8x8h4"]
+atlas = ExtResource("1_v0iea")
+region = Rect2(519, 332, 54, 39)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8x8h4"]
+radius = 28.071337
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xk4re"]
+radius = 28.442924
+
+[node name="Player" type="CharacterBody2D" unique_id=602395512]
+script = ExtResource("1_cvnsp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=839327362]
+texture = SubResource("AtlasTexture_8x8h4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2146747507]
+shape = SubResource("CircleShape2D_8x8h4")
+
+[node name="PenaltyTimer" type="Timer" parent="." unique_id=1545267532]
+wait_time = 10.0
+autostart = true
+
+[node name="MouthArea" type="Area2D" parent="." unique_id=1608006027]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MouthArea" unique_id=1954431408]
+shape = SubResource("CircleShape2D_xk4re")
+debug_color = Color(0.0013493653, 2.1951488e-05, 0.00046506856, 0.41960785)
+
+[node name="GrowParticles" type="CPUParticles2D" parent="." unique_id=2142005810]
+emitting = false
+amount = 20
+one_shot = true
+explosiveness = 0.8
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 100.0
+scale_amount_max = 5.0
+color = Color(0.8446141, 0, 0.24527717, 1)
+
+[node name="ShrinkParticles" type="CPUParticles2D" parent="." unique_id=1649422483]
+emitting = false
+amount = 20
+one_shot = true
+explosiveness = 0.8
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 100.0
+scale_amount_max = 5.0
+color = Color(0, 0.52384466, 0.016828243, 1)
+
+[node name="ChompSound" type="AudioStreamPlayer2D" parent="." unique_id=862500908]
+stream = ExtResource("3_vgqql")
+
+[node name="DamageSound" type="AudioStreamPlayer2D" parent="." unique_id=2087093156]
+stream = ExtResource("4_fkybt")

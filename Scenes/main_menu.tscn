@@ -1,0 +1,185 @@
+[gd_scene format=3 uid="uid://mk3ko1t55wqh"]
+
+[ext_resource type="Script" uid="uid://dotkolmmjwhtx" path="res://Scripts/main_menu.gd" id="1_1ehe0"]
+[ext_resource type="Texture2D" uid="uid://cu1jmv5u7qht7" path="res://Assets/Spritesheet/spritesheet-double.png" id="1_28flt"]
+[ext_resource type="FontFile" uid="uid://d1k8tjm0aq5eb" path="res://Fonts/Averia-Regular.ttf" id="2_48xlc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xk4re"]
+atlas = ExtResource("1_28flt")
+region = Rect2(640, 768, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fyw3e"]
+atlas = ExtResource("1_28flt")
+region = Rect2(0, 0, 512, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ehe0"]
+atlas = ExtResource("1_28flt")
+region = Rect2(287, 1153, 97, 47)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_48xlc"]
+texture = SubResource("AtlasTexture_1ehe0")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cp0ys"]
+atlas = ExtResource("1_28flt")
+region = Rect2(289, 1152, 95, 48)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_opfnp"]
+texture = SubResource("AtlasTexture_cp0ys")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n45e2"]
+atlas = ExtResource("1_28flt")
+region = Rect2(289, 1153, 94, 47)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ce3w2"]
+texture = SubResource("AtlasTexture_n45e2")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ehe0"]
+texture = SubResource("AtlasTexture_1ehe0")
+texture_margin_left = 20.0
+texture_margin_top = 20.0
+texture_margin_right = 20.0
+texture_margin_bottom = 20.0
+
+[node name="MainMenu" type="Control" unique_id=1960261772]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1ehe0")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1001934858]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.34020495, 0, 0.09169101, 1)
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=803686616]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -487.0
+offset_top = -139.0
+offset_right = 487.0
+offset_bottom = 139.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_xk4re")
+patch_margin_left = 40
+patch_margin_top = 40
+patch_margin_right = 40
+patch_margin_bottom = 40
+
+[node name="Text" type="Label" parent="NinePatchRect" unique_id=549757112]
+layout_mode = 0
+offset_left = 317.0
+offset_top = 99.0
+offset_right = 645.0
+offset_bottom = 154.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_48xlc")
+theme_override_font_sizes/font_size = 40
+text = "Join Game?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1826813973]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.37300003
+anchor_right = 0.5
+anchor_bottom = 0.37300003
+offset_left = -255.0
+offset_top = -63.840027
+offset_right = 257.0
+offset_bottom = 64.15997
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_fyw3e")
+
+[node name="Title" type="Label" parent="TextureRect" unique_id=1132834195]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 39.0
+offset_right = 417.0
+offset_bottom = 94.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_48xlc")
+theme_override_font_sizes/font_size = 40
+text = "The Seventh Seal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayButton" type="Button" parent="." unique_id=172337368]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -239.0
+offset_top = 89.0
+offset_right = -86.0
+offset_bottom = 163.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.54349333, 0, 0.17179638, 1)
+theme_override_colors/font_hover_color = Color(0.8907093, 3.3787786e-05, 0.64002836, 1)
+theme_override_fonts/font = ExtResource("2_48xlc")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_48xlc")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_opfnp")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ce3w2")
+text = "Play"
+
+[node name="SettingsButton" type="Button" parent="." unique_id=479882377]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.57600003
+anchor_top = 0.61600006
+anchor_right = 0.57600003
+anchor_bottom = 0.61600006
+offset_left = -73.920044
+offset_top = -34.28009
+offset_right = 79.079956
+offset_bottom = 39.71991
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.54349333, 0, 0.17179638, 1)
+theme_override_colors/font_hover_color = Color(0.8907093, 3.3787786e-05, 0.64002836, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("2_48xlc")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_48xlc")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_1ehe0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1ehe0")
+text = "Settings
+"
+
+[connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
